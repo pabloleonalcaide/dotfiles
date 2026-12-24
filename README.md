@@ -1,13 +1,24 @@
-<h1 align="center">
-  .dotfiles created using <a href="https://github.com/CodelyTV/dotly">🌚 dotly</a>
-</h1>
+# dotfiles
 
-## Restore your Dotfiles
+Configuración personal de macOS (Apple Silicon).
 
-* Install git
-* Clone your dotfiles repository `git clone [your repository of dotfiles] $HOME/.dotfiles`
-* Go to your dotfiles folder `cd $HOME/.dotfiles`
-* Install git submodules `git submodule update --init --recursive`
-* Install your dotfiles `DOTFILES_PATH="$HOME/.dotfiles" DOTLY_PATH="$DOTFILES_PATH/modules/dotly" "$DOTLY_PATH/bin/dot" self install`
-* Restart your terminal
-* Import your packages `dot package import`
+## Contenido
+
+- `zsh/`: configuración de zsh sobre [oh-my-zsh](https://ohmyz.sh/).
+  - `.zshrc`: Homebrew, oh-my-zsh, nvm y PATH; carga el resto.
+  - `aliases.zsh`, `functions.zsh`, `exports.zsh`.
+- `vscode/`: `settings.json`, `keybindings.json` y snippets de VS Code (copia de
+  `~/Library/Application Support/Code/User`; no se enlaza, para no chocar con Settings Sync).
+
+## Requisitos
+
+Homebrew en `/opt/homebrew`, oh-my-zsh con el plugin `zsh-autosuggestions`, nvm, fzf y jq.
+
+## Instalación
+
+```sh
+git clone https://github.com/pabloleonalcaide/dotfiles.git ~/dev/dotfiles
+~/dev/dotfiles/install.sh   # enlaza ~/.zshrc y guarda una copia del anterior
+```
+
+Para la config de VS Code, copia los archivos de `vscode/` a `~/Library/Application Support/Code/User/`.
