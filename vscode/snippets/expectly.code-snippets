@@ -1,0 +1,10 @@
+{
+	"falsy expect to fill test": {
+		"scope": "javascript,typescript",
+		"prefix": "expectly",
+		"body": [
+			"expect(true).toBe(false);",
+		],
+		"description": "Falsy expect to fill test"
+	}
+}

@@ -1,0 +1,123 @@
+{
+  // === EDITOR: ajustes para reducir fatiga visual ===
+  "editor.fontFamily": "'Fira Code', 'JetBrains Mono', monospace",
+  "editor.fontLigatures": true,
+  "editor.fontSize": 13,                    
+  "editor.lineHeight": 1.6,    
+  "editor.letterSpacing": 0.3, 
+  "editor.cursorBlinking": "solid",         
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.cursorWidth": 2,     
+  "editor.renderWhitespace": "none",        
+  "editor.renderLineHighlight": "gutter",   
+  "editor.smoothScrolling": true,
+  "editor.fontWeight": "400",
+  
+  "diffEditor.maxComputationTime": 0,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.dragAndDrop": false,
+  "editor.formatOnSave": true,
+  "editor.formatOnSaveMode": "modifications",
+  "editor.guides.bracketPairs": true,
+  "editor.lightbulb.enabled": "off",
+  "editor.minimap.enabled": false,
+  "editor.suggestSelection": "first",
+  "editor.suggest.showWords": true,
+  "editor.wordWrap": "on",
+  "extensions.autoUpdate": "on",
+  "files.autoSave": "onFocusChange",
+  "files.exclude": {
+    "**/.DS_Store": true,
+    "**/.turbo": true
+  },
+  "git.autofetch": true,
+  "git.openRepositoryInParentFolders": "always",
+  "js/ts.suggest.autoImports": true,
+  "js/ts.updateImportsOnFileMove.enabled": "prompt",
+  "security.promptForLocalFileProtocolHandling": false,
+  "security.workspace.trust.untrustedFiles": "open",
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "terminal.integrated.fontFamily": "Fira Code",
+  "update.showReleaseNotes": false,
+  
+  // === WORKBENCH: animaciones y movimiento reducidos ===
+  "workbench.list.smoothScrolling": true,
+  "workbench.reduceMotion": "on",
+  "workbench.enableExperiments": false,
+  "workbench.settings.enableNaturalLanguageSearch": false,
+  "workbench.startupEditor": "newUntitledFile",
+  "workbench.statusBar.visible": false, 
+  "workbench.colorTheme": "Nord",
+  "workbench.preferredHighContrastColorTheme": "Nord",
+  
+  // === COLORES PERSONALIZADOS: paleta desaturada ===
+  "workbench.colorCustomizations": {
+    "activityBar.activeBackground": "#3a4a5c",
+    "activityBar.activeBorder": "#7a9bb8",
+    "activityBar.border": "#2d3a47",
+    "activityBar.foreground": "#c8d4e0",
+    "activityBar.inactiveForeground": "#7a8896",
+    
+    // Notificaciones - rojo terracota apagado en lugar de verde brillante
+    "activityBarBadge.background": "#a8634a",
+    "activityBarBadge.foreground": "#f5ebe0",
+    
+    // Breadcrumbs
+    "breadcrumb.focusForeground": "#9ab4c8",
+    "breadcrumb.foreground": "#a8b4c0",
+    "contrastBorder": "#1a1f26",
+    
+    // Brackets - colores diferenciables pero desaturados
+    "editorBracketHighlight.foreground1": "#7a9bb8",
+    "editorBracketHighlight.foreground2": "#c4986a",
+    "editorBracketHighlight.foreground3": "#a08bb0",
+    "editorBracketHighlight.foreground4": "#6a9b9b",
+    "editorBracketHighlight.foreground5": "#8ba373",
+    "editorBracketHighlight.foreground6": "#9ca5b3",
+    "editorBracketHighlight.unexpectedBracket.foreground": "#b56b6b",
+    
+    // Selección y tabs
+    "list.activeSelectionBackground": "#3d4856",
+    "panel.border": "#2d3a47",
+    "sideBar.border": "#2d3a47",
+    "tab.activeBackground": "#3a4a5c",
+    "tab.activeBorder": "#7a9bb8",
+    "tab.hoverBorder": "#7a9bb8",
+    "tab.hoverForeground": "#e0e8f0",
+    
+    // Terminal
+    "terminal.background": "#1e2530",
+    "terminal.foreground": "#c8d4e0",
+    "terminal.ansiBrightRed": "#b56b6b"
+  },
+  
+  // === ZEN MODE ===
+  "zenMode.hideLineNumbers": false,
+  "zenMode.silentNotifications": true,      // Cambiado: menos interrupciones
+  
+  // === COPILOT / CLAUDE ===
+  "github.copilot.editor.enableCodeActions": true,
+  "github.copilot.chat.languageContext.typescript.enabled": true,
+  "chat.agent.enabled": true,
+  "github.copilot.enable": {
+    "chat": true,
+    "inline": false,
+    "editor": false
+  },
+  "github.copilot.chat.languageContext.fix.typescript.enabled": true,
+  "github.copilot.chat.languageContext.inline.typescript.enabled": true,
+  "biome.suggestInstallingGlobally": false,
+  "cursor.cpp.enablePartialAccepts": true,
+  "claudeCode.preferredLocation": "panel",
+  "claudeCode.initialPermissionMode": "plan",
+  "diffEditor.ignoreTrimWhitespace": false,
+  "json.schemaDownload.trustedDomains": {
+    "https://schemastore.azurewebsites.net/": true,
+    "https://raw.githubusercontent.com/": true,
+    "https://www.schemastore.org/": true,
+    "https://json.schemastore.org/": true,
+    "https://json-schema.org/": true,
+    "https://biomejs.dev": true
+  }
+
+}
